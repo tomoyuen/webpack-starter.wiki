@@ -10,10 +10,8 @@ function average_arr(arr,group) {
 	// 生成一个随机的数组
 	for (var i = arr.length; i > 0; i--) {
 		var random_index = parseInt(Math.random()*i);
-
 		random_arr.push(arr[random_index]);
 		arr.splice(random_index,1);
-
 	}
 	// 将随机数组中的元素依次放入group的子数组中
 	for (let i = 0; i < counter; i++) {
