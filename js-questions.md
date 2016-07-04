@@ -25,3 +25,5 @@ function average_arr(arr,group) {
 };
 
 </pre>
+
+- 组合问题：求arr=['hello','world','foo','bar']的所有组合
